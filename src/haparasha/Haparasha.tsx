@@ -27,19 +27,19 @@ const BodyContainer = styled.div`
     190px //70
     140px //80
     110px //90
-    200px //95
-    250px //100
+    230px //95
+    200px //100
     50px; //110
   grid-template-columns: 500px 500px;
   grid-template-areas: "Title Title" //10
-    "VortShir VortShir  " //20
-    " Magic  Yahe   " //30
+    "Vort Vort  " //20
+    " Magic  Chida   " //30
     "BlankSpace BlankSpace" //40
     "PageTitle  PageTitle " //50
     " Parasha    Sahir  " //60
-    " Chida  Hizok   " //70
-    "   Tora  Hizok  " //80
-    "   Shiraim  Hizok  " //90
+    " Hizok  Hizok   " //70
+    "   Hizok  Hizok  " //80
+    "   Tora  Tora  " //90
     " FW  RIP   " //95
     " Pitaron Pitaron   " // 100
     " Contact Contact "; //110
@@ -55,15 +55,13 @@ const Haparasha = () => {
       <Title />
       <PageTitle />
       <Pitaron />
-      <VortShir height={930} width={1000} />
-      <Yahe padding={10} />
+      <Vort />
       <Magic />
       <Parasha />
       <Chida />
       <OtherLines gridArea="Sahir" num={1} padding={10} />
       <OtherLines gridArea="Hizok" num={3} padding={10} />
       <OtherLines gridArea="Tora" num={4} />
-      <OtherLines gridArea="Shiraim" num={6} padding={10} />
       <CommonFrameWithoutTitle gridArea="Contact" content={l10n.contact} />
       <CommonFrameWithoutTitle
         gridArea="RIP"
