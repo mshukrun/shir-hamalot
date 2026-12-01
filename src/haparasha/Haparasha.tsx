@@ -19,14 +19,13 @@ const BodyContainer = styled.div`
   height: 2800px;
   width: 1200px;
   grid-template-rows: 220px //10
-    1040px //20
+    1045px //20
     210px //30
-    10px //40
+    1px //40
     120px //50
-    350px //60
-    190px //70
-    140px //80
-    110px //90
+    270px //60
+    130px //70
+    280px //80
     230px //95
     200px //100
     50px; //110
@@ -37,9 +36,8 @@ const BodyContainer = styled.div`
     "BlankSpace BlankSpace" //40
     "PageTitle  PageTitle " //50
     " Parasha    Sahir  " //60
-    " Hizok  Hizok   " //70
-    "   Hizok  Hizok  " //80
-    "   Tora  Tora  " //90
+    " Tora    Sahir  " //70
+    " Hizok  Hizok   " //80
     " FW  RIP   " //95
     " Pitaron Pitaron   " // 100
     " Contact Contact "; //110

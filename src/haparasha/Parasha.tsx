@@ -9,7 +9,7 @@ const OL = styled.ol`
   ${RegularText}
   text-align: right;
   list-style: none;
-  padding: 5px 40px 10px;
+  padding: 5px 20px 10px;
 `;
 
 const LI = styled.li`
@@ -36,6 +36,7 @@ const Parasha = () => {
       gridArea="Parasha"
       title={l10n.parasha.title}
       content={l10n.parasha.subtitle}
+      padding={20}
     >
       <OL>
         {questions.map((question) => {
